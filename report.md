@@ -21,11 +21,9 @@ date: 2026-13-12
 | `WORD-2` | 60 (3.93%) | `F-REDUCE` | 56 (3.67%) | `G-AREA` | 16 (1.05%) |
 | `N-SUB-MULTI` | 60 (3.93%) | `U-LEN` | 56 (3.67%) | `G-PERIM` | 15 (0.98%) |
 | `N-MUL-MULTI` | 60 (3.93%) | `EQ-MUL` | 55 (3.60%) | **Всього (29)** | **1527 (100%)** |
-
-| Навичка (`skill`) | AVG, D-MUL10, D-SUB, EQ-ADD-SUB, N-ADD-MULTI, N-ROUND, N-ORDER, WORD-2, N-SUB-MULTI, N-MUL-MULTI, N-DIVTEST (11 навичок) | MOTION, P-PCT, WORD-1 | N-DIV-MULTI, N-DIVREM | U-MASS, F-REDUCE, U-LEN | EQ-MUL, D-ADD | N-GCD, U-TIME | N-LCM, G-VOL, N-POWER, F-MIXED | G-AREA, G-PERIM |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **К-сть (шт.)** | по 60 | по 59 | по 58 | по 56 | по 55 | по 51 | 43, 43, 42, 34 | 16, 15 |
-| **Частка (%)** | по 3.93% | по 3.87% | по 3.80% | по 3.67% | по 3.60% | по 3.34% | 2.82%–2.23% | 1.05%, 0.98% |
+,
+Тобто бачимо, що більшість (16 тематик мають майже однакову репрезентацію 60-58), 7 між 56 та 51, 3 43-42, 1 34 і 2 найменш репрезентовані -- 16 та 15 для Площа прямокутника й квадрата та Периметр прямокутника й квадрата відповідно.
+### Моделі
 ## Method
 
 Inline math works with single dollars: $f(x) = \sigma(Wx + b)$. Display math uses double dollars:
