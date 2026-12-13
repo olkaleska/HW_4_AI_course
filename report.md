@@ -1,12 +1,12 @@
 ---
-title: Homework 1 -- Your Title Here
-author: John Doe
+title: Homework 4 -- Ukrainian School Math with Small LLMs
+author: Olesia Hapiuk
 course: Artificial Intelligence · UCU
-date: 2026-10-12
+date: 2026-13-12
 ---
 
 ## Introduction
-
+### 
 Write your report here using regular **Markdown**. This text is an example — replace it.
 
 ## Method
