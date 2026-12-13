@@ -6,8 +6,8 @@ date: 2026-13-12
 ---
 
 ## Introduction
-### 
-Write your report here using regular **Markdown**. This text is an example — replace it.
+### Огляд даних датасету
+<img width="1189" height="889" alt="image" src="https://github.com/user-attachments/assets/e7a7c049-eab2-463a-a131-6052244fe5a3" />
 
 ## Method
 
