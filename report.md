@@ -107,6 +107,18 @@ date: 2026-13-12
 - **Результат на `val_split` (306 задач):** **97.06%** (297/306) — приріст **+6.21 в.п.** проти 2-shot промптингу базової моделі (**90.85%**); адаптер збережено як `gemma3_4b_qwen14b_distilled_lora`, опубліковано на Hugging Face (`AbraCadabrA24536/gemma-3-4b-uk-math5-lora`) та використано для генерації сабміту `submission_qwen14b_distilled_clean.csv`.
 ```[cite: 11]
 
+
+#### Публікація fine-tuned моделей на Hugging Face
+- **Найкраща модель (`MamayLM-4B` + LoRA SFT, 97.71%):** [`AbraCadabrA24536/mamaylm-4b-uk-math5-lora`](https://huggingface.co/AbraCadabrA24536/mamaylm-4b-uk-math5-lora)
+  - **Base model:** `INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0`
+  - **Training data:** синтетичні траєкторії «План + Python-код», дистильовані з `Qwen3-8B` та верифіковані виконанням коду в пісочниці (`pred == gold`), із балансуванням складних тем (`D-MUL10`, `F-MIXED`, `F-REDUCE`, `N-GCD`, `N-ROUND`, `U-MASS`, `D-ADD`) та типових помилок.
+  - **Training setup:** LoRA SFT (`r=16`, `lora_alpha=16`, `lora_dropout=0.05`, `lr=8e-5`, 1.5 епохи, `batch_size=16`, `adamw_8bit`, `train_on_responses_only`).
+  - **Validation accuracy:** **97.71%** (299/306 на `val_split`, +29.41 в.п. проти бейслайну 68.30%).
+- **Дистильована модель (`Gemma-3-4B-it` + LoRA SFT, 97.06%):** [`AbraCadabrA24536/gemma-3-4b-uk-math5-lora`](https://huggingface.co/AbraCadabrA24536/gemma-3-4b-uk-math5-lora)
+  - **Base model:** `unsloth/gemma-3-4b-it`
+  - **Training data:** 1208 верифікованих траєкторій «План + Python-код», дистильованих з `Qwen3-14B` (`qwen3_distill_clean.csv`).
+  - **Training setup:** LoRA SFT (`r=16`, `lora_alpha=16`, `lora_dropout=0.05`, `lr=1e-4`, 1.5 епохи, `batch_size=16`, `adamw_8bit`, `train_on_responses_only`).
+  - **Validation accuracy:** **97.06%** (297/306 на `val_split`, +6.21 в.п. проти 2-shot промптингу 90.85%).
 ## Results
 
 ## Results
